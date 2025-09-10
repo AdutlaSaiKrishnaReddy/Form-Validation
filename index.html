@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            text-align: center;
+            align-items: center;
+        }
+
+        form {
+            width: 500px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Bus pass Application</h1>
+
+    <form id="student-details">
+        <fieldset>
+            <legend>Student Details</legend>
+
+            <label for=" first name">First Name: </label>
+            <input id="first name" type="text" minlength="8" maxlength="20" required> <br>
+            <label for="last name">Last Name: </label>
+            <input id="Last name" type="text" minlength="8" maxlength="20" required> <br>
+            <label for="guardian">Guardian</label>
+            <input type="type" id="guardian" minlength="8" maxlength="20" required> <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Student Contact Details</legend>
+            <label for="PhNo">Contact Number: </label><input type="text" id="PhNo" minlength="10" maxlength="10"
+                required> <br>
+            <label for="email">email: </label><input type="email" id="email" required>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Education Details</legend>
+            Enter your latest education details:<br>
+            <label for="ssc">SSC</label> <input type="radio" id="ssc" name="education"> <input type="text"
+                placeholder="CGPA / Percentage" required> <br>
+            <label for="inter">Intermediate</label> <input type="radio" id="inter" name="education"> <input type="text"
+                placeholder="CGPA / Percentage" required> <br>
+            <label for="Btech">BTech</label> <input type="radio" id="Btech" name="education"> <input type="text"
+                placeholder="CGPA / Percentage" required> <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>personal details</legend>
+            <label for="photo">upload your photo:</label><input type="file" id="photo">
+            <br>
+            <label for="salary">Range of salary expectation:</label>
+            <input list="Salary-range" id="salary">
+            <datalist id="Salary-range">
+                <option value="0-3 LPA">
+                <option value="3-6 LPA">
+                <option value="6-10 LPA">
+                <option value="10-15 LPA">
+                <option value="15+ LPA">
+            </datalist>
+        </fieldset>
+
+        <fieldset>
+            <legend>Message Box</legend>
+            <textarea cols="100" rows="5"></textarea>
+        </fieldset>
+        <button type="submit">Submit</button>
+    </form>
+
+
+
+</body>
+
+</html>
